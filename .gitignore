@@ -1,0 +1,8 @@
+# Project exclude paths
+/two-wheeler-platform/common/target/
+/two-wheeler-platform/gateway/target/
+/two-wheeler-platform/location-service/target/
+/two-wheeler-platform/platform-service/target/
+/two-wheeler-platform/towing-service/target/
+/two-wheeler-platform/web-bff/target/
+/two-wheeler-platform/workshop-service/target/
